@@ -1,0 +1,6 @@
+{
+  "name": "CareerConnect",
+  "description": "Smart job and internship portal connecting students, fresh graduates, and verified hiring teams.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

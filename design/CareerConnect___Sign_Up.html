@@ -1,0 +1,265 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign Up — CareerConnect</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="2df5c3edfc8288d6===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#2563EB',
+        'on-primary': '#FFFFFF',
+        'primary-hover': '#1D4ED8',
+        'primary-container': '#DBE1FF',
+        'on-primary-container': '#00174B',
+        'secondary': '#172554',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#EFF0FF',
+        'on-secondary-container': '#172554',
+        'background': '#F8FAFC',
+        'on-background': '#1E293B',
+        'surface': '#FFFFFF',
+        'on-surface': '#1E293B',
+        'on-surface-variant': '#64748B',
+        'surface-container-low': '#F1F5F9',
+        'surface-container': '#E2E8F0',
+        'outline': '#E2E8F0',
+        'outline-variant': '#CBD5E1',
+        'success': '#16A34A',
+        'on-success': '#272727',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#F59E0B',
+        'on-warning': '#451A03',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'error': '#EF4444',
+        'on-error': '#1C1C1C',
+        'error-container': '#FEE2E2',
+        'on-error-container': '#7F1D1D',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '80px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Poppins"', 'sans-serif'],
+        'headline': ['"Poppins"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.96px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.64px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.35px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'card-hover': '200ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'card-hover': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'card-hover': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-background text-on-background font-body antialiased">
+  <div class="min-h-screen flex flex-col justify-between">
+
+    <!-- Minimal Auth Header -->
+    <header class="bg-surface border-b border-outline">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-xl h-16 flex items-center justify-between">
+        <a href="../landing/LandingPage.html" class="flex items-center gap-gutter-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded">
+          <div class="w-9 h-9 rounded bg-primary text-on-primary flex items-center justify-center">
+            <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">hub</span>
+          </div>
+          <span data-design-text-token="headline-sm" class="font-headline text-headline-sm text-secondary">CareerConnect</span>
+        </a>
+        <a href="../landing/LandingPage.html" data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface inline-flex items-center gap-gutter-xs transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+          <span>Back to Home</span>
+        </a>
+      </div>
+    </header>
+
+    <!-- Centered Sign Up Card -->
+    <main class="flex-1 flex items-center justify-center px-gutter-md py-section-sm">
+      <div class="w-full max-w-md bg-surface border border-outline rounded-lg p-gutter-xl shadow-sm flex flex-col gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-xs text-center">
+          <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-secondary">Create Your Account</h1>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Start discovering internships or hiring verified campus talent.</p>
+        </div>
+
+        <!-- Role Toggle -->
+        <div role="tablist" aria-label="Account role" class="grid grid-cols-2 gap-gutter-xs bg-surface-container-low p-gutter-xs rounded-md border border-outline">
+          <button type="button" role="tab" aria-selected="true" id="role-seeker" class="py-gutter-xs px-gutter-sm rounded bg-surface text-on-surface shadow-sm transition-colors duration-state-change">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Student / Job Seeker</span>
+          </button>
+          <button type="button" role="tab" aria-selected="false" id="role-recruiter" class="py-gutter-xs px-gutter-sm rounded text-on-surface hover:bg-surface/60 transition-colors duration-state-change">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Recruiter</span>
+          </button>
+        </div>
+
+        <form class="flex flex-col gap-gutter-md">
+          <!-- Full Name -->
+          <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs w-full">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">Full Name</span>
+            <input type="text" required placeholder="Priya Nair" autocomplete="name" class="w-full rounded border border-outline-variant bg-surface px-gutter-md py-gutter-sm text-body-md font-body text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:ring-2 focus:ring-primary/20 focus:outline-none">
+          </label>
+
+          <!-- Email Address -->
+          <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-gutter-xs w-full">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">Email Address</span>
+            <div class="relative flex items-center">
+              <span class="material-symbols-outlined text-title-md text-on-surface-variant absolute left-3 pointer-events-none" aria-hidden="true">mail</span>
+              <input id="signup-email" type="email" required placeholder="priya.nair@university.edu" inputmode="email" autocomplete="email" class="w-full rounded border border-outline-variant bg-surface pl-10 pr-gutter-md py-gutter-sm text-body-md font-body text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:ring-2 focus:ring-primary/20 focus:outline-none">
+            </div>
+          </label>
+
+          <!-- Password -->
+          <div class="flex flex-col gap-gutter-xs w-full">
+            <label for="signup-password" data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">Password</label>
+            <div class="relative flex items-center">
+              <span class="material-symbols-outlined text-title-md text-on-surface-variant absolute left-3 pointer-events-none" aria-hidden="true">lock</span>
+              <input id="signup-password" type="password" required placeholder="Create a strong password" autocomplete="new-password" aria-describedby="signup-password-hint" class="w-full rounded border border-outline-variant bg-surface pl-10 pr-10 py-gutter-sm text-body-md font-body text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:ring-2 focus:ring-primary/20 focus:outline-none">
+              <button type="button" id="toggle-signup-password" aria-label="Show password" class="absolute right-3 text-on-surface-variant hover:text-on-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">visibility</span>
+              </button>
+            </div>
+            <span id="signup-password-hint" data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Must be at least 8 characters with a number.</span>
+          </div>
+
+          <!-- Terms -->
+          <label class="inline-flex items-start gap-gutter-sm cursor-pointer">
+            <input type="checkbox" required class="mt-0.5 rounded border-outline-variant text-primary focus:ring-primary">
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">
+              I agree to the <a href="#terms" class="text-primary hover:underline">Terms of Service</a> and <a href="#privacy" class="text-primary hover:underline">Privacy Policy</a>.
+            </span>
+          </label>
+
+          <!-- Primary Submit -->
+          <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center bg-primary hover:bg-primary-hover text-on-primary px-gutter-lg py-gutter-sm rounded transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2">
+            <span id="signup-submit-label" data-design-text-token="label-lg" class="font-label text-label-lg">Create Student Account</span>
+          </button>
+        </form>
+
+        <!-- Divider -->
+        <div class="relative flex items-center justify-center">
+          <div class="border-t border-outline w-full"></div>
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant bg-surface px-gutter-sm shrink-0">or sign up with</span>
+          <div class="border-t border-outline w-full"></div>
+        </div>
+
+        <!-- Social Sign-Up -->
+        <div class="grid grid-cols-2 gap-gutter-sm">
+          <button type="button" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-xs bg-surface hover:bg-surface-container-low text-on-surface border border-outline-variant px-gutter-md py-gutter-sm rounded transition-colors duration-state-change">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.665-5.17 3.665-9.17Z"></path><path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.11-6.72-4.96H1.29v3.14C3.26 21.3 7.31 24 12 24Z"></path><path fill="#FBBC05" d="M5.28 14.24c-.24-.72-.38-1.49-.38-2.24s.14-1.52.38-2.24V6.62H1.29C.47 8.24 0 10.06 0 12s.47 3.76 1.29 5.38l3.99-3.14Z"></path><path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.26 2.7 1.29 6.62l3.99 3.14c.95-2.85 3.6-4.96 6.72-4.96Z"></path></svg>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Google</span>
+          </button>
+          <button type="button" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-xs bg-surface hover:bg-surface-container-low text-on-surface border border-outline-variant px-gutter-md py-gutter-sm rounded transition-colors duration-state-change">
+            <svg class="w-4 h-4 fill-primary" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"></path></svg>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">LinkedIn</span>
+          </button>
+        </div>
+
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant text-center">
+          Already have an account? <a href="../login/Login.html" class="font-label text-label-lg text-primary hover:underline">Sign In</a>
+        </p>
+      </div>
+    </main>
+
+    <!-- Minimal Auth Footer -->
+    <footer class="py-gutter-md text-center">
+      <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">© 2026 CareerConnect Inc. Protected by enterprise-grade security.</p>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      var seekerBtn = document.getElementById('role-seeker');
+      var recruiterBtn = document.getElementById('role-recruiter');
+      var emailInput = document.getElementById('signup-email');
+      var submitLabel = document.getElementById('signup-submit-label');
+
+      function setRole(role) {
+        var isSeeker = role === 'seeker';
+        seekerBtn.setAttribute('aria-selected', isSeeker ? 'true' : 'false');
+        recruiterBtn.setAttribute('aria-selected', isSeeker ? 'false' : 'true');
+        if (isSeeker) {
+          seekerBtn.className = 'py-gutter-xs px-gutter-sm rounded bg-surface text-on-surface shadow-sm transition-colors duration-state-change';
+          recruiterBtn.className = 'py-gutter-xs px-gutter-sm rounded text-on-surface-variant hover:text-on-surface transition-colors duration-state-change';
+          emailInput.placeholder = 'priya.nair@university.edu';
+          submitLabel.textContent = 'Create Student Account';
+        } else {
+          recruiterBtn.className = 'py-gutter-xs px-gutter-sm rounded bg-surface text-on-surface shadow-sm transition-colors duration-state-change';
+          seekerBtn.className = 'py-gutter-xs px-gutter-sm rounded text-on-surface-variant hover:text-on-surface transition-colors duration-state-change';
+          emailInput.placeholder = 'hiring@company.com';
+          submitLabel.textContent = 'Create Recruiter Account';
+        }
+      }
+
+      if (seekerBtn && recruiterBtn) {
+        seekerBtn.addEventListener('click', function () { setRole('seeker'); });
+        recruiterBtn.addEventListener('click', function () { setRole('recruiter'); });
+      }
+
+      var toggleBtn = document.getElementById('toggle-signup-password');
+      var pwdInput = document.getElementById('signup-password');
+      if (toggleBtn && pwdInput) {
+        toggleBtn.addEventListener('click', function () {
+          var isPassword = pwdInput.type === 'password';
+          pwdInput.type = isPassword ? 'text' : 'password';
+          toggleBtn.setAttribute('aria-label', isPassword ? 'Hide password' : 'Show password');
+          toggleBtn.querySelector('span').textContent = isPassword ? 'visibility_off' : 'visibility';
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>
